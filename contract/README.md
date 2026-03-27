@@ -5,19 +5,72 @@
 This repository uses the recommended structure for a Soroban project:
 
 ```text
-.
-├── contracts
-│   └── hello_world
-│       ├── src
-│       │   ├── lib.rs
-│       │   └── test.rs
-│       └── Cargo.toml
-├── Cargo.toml
-└── README.md
-```<img width="1907" height="886" alt="image" src="https://github.com/user-attachments/assets/ff447bbe-d2f9-4358-afb5-bc8267bb99ed" />
-CBFLH7VSRKWVW4DNG2VMSRSUOWGOQDOBKSR7F2FL3PA5PUBP5VJGYWTR
+# 🎮 Stellar Gaming Leaderboard
 
-- New Soroban contracts can be put in `contracts`, each in their own directory. There is already a `hello_world` contract in there to get you started.
-- If you initialized this project with any other example contracts via `--with-example`, those contracts will be in the `contracts` directory as well.
-- Contracts should have their own `Cargo.toml` files that rely on the top-level `Cargo.toml` workspace for their dependencies.
-- Frontend libraries can be added to the top-level directory as well. If you initialized this project with a frontend template via `--frontend-template` you will have those files already included.
+A decentralized gaming leaderboard system built on the Stellar blockchain using a WASM smart contract.  
+This project ensures fair, transparent, and tamper-proof ranking of players across games.
+
+---
+
+## 🚀 Live Contract
+
+- Contract Address:  
+  CBFLH7VSRKWVW4DNG2VMSRSUOWGOQDOBKSR7F2FL3PA5PUBP5VJGYWTR
+
+- Network: Testnet  
+- Explorer: https://stellar.expert/explorer/testnet/contract/CBFLH7VSRKWVW4DNG2VMSRSUOWGOQDOBKSR7F2FL3PA5PUBP5VJGYWTR
+
+---
+
+## 💡 Project Idea
+
+Traditional gaming leaderboards can be:
+- Manipulated by admins  
+- Lacking transparency  
+- Centralized  
+
+This project solves that using blockchain:
+
+- Scores stored on-chain  
+- No cheating or tampering  
+- Fully transparent  
+- Trustless system  
+
+---
+
+## 🧠 How It Works
+
+1. Players submit their scores  
+2. Smart contract validates and stores the score  
+3. Leaderboard updates automatically  
+4. Anyone can view rankings publicly  
+
+---
+
+## ⚙️ Features
+
+- On-chain leaderboard tracking  
+- Immutable score storage  
+- Fast and low-cost transactions (Stellar)  
+- Public verification of results  
+- Fair competition environment  
+
+---
+
+## 🏗️ Tech Stack
+
+- Blockchain: Stellar (Soroban)  
+- Smart Contract: WASM  
+- Language: Rust (Soroban SDK)  
+- Explorer: Stellar Expert  
+
+---
+
+## 📦 Contract Functions (Example)
+
+```rust
+submit_score(player: Address, score: u32)
+get_leaderboard() -> Vec<(Address, u32)>
+get_player_score(player: Address) -> u32
+CBFLH7VSRKWVW4DNG2VMSRSUOWGOQDOBKSR7F2FL3PA5PUBP5VJGYWTR
+<img width="1915" height="883" alt="image" src="https://github.com/user-attachments/assets/411ea46b-5336-4bc3-9527-046fa192c166" />
